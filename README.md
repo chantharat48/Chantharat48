@@ -26,5 +26,5 @@ Hi 👋 My name is Chantharat Chanakun
 
 
 ประวัติการอบรม
-<img src="img/p.PNG"  style="width: 300px; height: 500px; object-fit: cover;" >
-<img src="img/p2.PNG" style="width: 300px; height: 500px; object-fit: cover;" >
+<img src="img/p.PNG"  style="width: 350px; height: 500px; object-fit: cover;" >
+<img src="img/p2.PNG" style="width: 350px; height: 500px; object-fit: cover;" >
