@@ -3,8 +3,8 @@ Hi 👋 My name is Chantharat Chanakun
 
 ชื่อนางสาวจันทรัศม์ ชนะกุล ชื่อเล่นน้ำใส อายุ 17 ปี
 ---------------------------------------------------
-
-ประวัติการศึกษา
+---
+## ประวัติการศึกษา
 
 จบชั้นมัธยมศึกษาตอนต้นจากโรงเรียนบ้านถ้ำโกบ เกรดเฉลี่ยรวม 3.96
 
@@ -19,12 +19,19 @@ Hi 👋 My name is Chantharat Chanakun
 
   
 </p>
-
+---
 ### Socials
 
 <p align="left"> <a href="https://www.github.com/chantharat48" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
-
+---
 
 ประวัติการอบรม
 <img src="img/p.PNG"  style="width: 350px; height: 500px; object-fit: cover;" >
 <img src="img/p2.PNG" style="width: 350px; height: 500px; object-fit: cover;" >
+
+---
+## 📫 ช่องทางการติดต่อ
+
+- **Email:** 68219010023@kbtc.ac.th
+- **Phone:** 0923342848
+---
