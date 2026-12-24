@@ -26,8 +26,8 @@ Socials
 
 ---------------------------------------------------
 ## ประวัติการอบรม
-<img src="img/p.PNG"  style="width: 350px; height: 500px; object-fit: cover;" >
-<img src="img/p2.PNG" style="width: 350px; height: 500px; object-fit: cover;" >
+<img src="img/p.PNG"  style="width: 350px; height: 500px; object-fit: cover;" > <img src="img/p2.PNG" style="width: 350px; height: 500px; object-fit: cover;" >
+
 
 ---
 ## 📫 ช่องทางการติดต่อ
